@@ -138,13 +138,6 @@ landing-a-rocket/
 │   ├── baseline/                         # Baseline PPO landing clip
 │   ├── hover_hack/                       # Hover-hacking failure clip
 │   └── fixed/                            # Fixed Potential+Time landing clip
-├── linkedin/
-│   ├── carousel_lunar_lander_reward_shaping.pdf  # 7-slide 1080x1350 LinkedIn Carousel PDF
-│   ├── linkedin_post.md                          # Copy-ready post variants
-│   ├── project_section.md                        # Copy-ready LinkedIn Projects description
-│   ├── README.md                                 # Upload instructions
-│   └── images/                                   # Static PNG snapshots & summary card
-├── tests/
-│   └── test_notebook.py                  # Notebook & reward wrapper verification tests
-└── docs/                                 # Design spec and implementation plan
+└── tests/
+    └── test_notebook.py                  # Notebook & reward wrapper verification tests
 ```

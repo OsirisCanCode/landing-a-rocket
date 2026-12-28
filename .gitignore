@@ -61,3 +61,7 @@ runs/
 *.swp
 *.swo
 *~
+
+# Local-only folders
+linkedin/
+docs/
